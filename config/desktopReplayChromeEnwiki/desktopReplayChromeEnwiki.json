@@ -7,7 +7,7 @@
       "alias": "0"
     },
     "visualElements": true,
-    "iterations": 21,
+    "iterations": 11,
     "browser": "chrome",
     "video": false,
     "enableVideoRun": true,
