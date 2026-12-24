@@ -50,5 +50,10 @@
   "copyLatestFilesToBaseGraphiteNamespace": true,
   "compare": {
     "baselinePath": "/baseline"
+  },
+  "trend": {
+    "enable": true,
+    "minChangePercent": 2,
+    "minChangeValue": 10
   }
 }
