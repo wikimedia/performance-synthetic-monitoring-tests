@@ -17,7 +17,7 @@
     "flushDNS": true,
     "chrome": {
       "collectConsoleLog": true,
-      "enableTraceScreenshots": true,
+      "enableTraceScreenshots": false,
       "includeResponseBodies": "all",
       "traceCategory": ["disabled-by-default-v8.cpu_profiler"]
     },
